@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+out/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+# Local user data (consent store) — never commit real user preferences.
+data/
+
+
+
+
+
+
+
+
+
+
+
+
