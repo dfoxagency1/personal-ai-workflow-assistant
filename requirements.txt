@@ -1,0 +1,5 @@
+# Core: no required runtime dependencies (stdlib only).
+# Optional: PDF generation
+reportlab>=4.0
+# Dev / tests
+pytest>=8.0
